@@ -1,32 +1,30 @@
-# Address Book System (C Project)
+# Inverted Search Engine (C Project)
 
-A simple command-line Address Book application built using C programming language.  
-It allows users to store, manage, and search contact details using file handling and structures.
+This project implements an **Inverted Search Engine in C**, which builds an inverted index from multiple text files and allows efficient searching of words across those files.
 
 ---
 
 ## 🚀 Features
-- Add new contacts
-- View all saved contacts
-- Search contact by name or phone number
-- Edit existing contacts
-- Delete contacts
-- Persistent storage using file handling
+- Create inverted index from multiple files
+- Search any word across files
+- Display word occurrences with file names
+- Dynamic update of index
+- Efficient searching using data structures
 
 ---
 
 ## 🧠 Concepts Used
-- Structures in C
-- File Handling (fread, fwrite, fopen, fclose)
+- Hash Table / Linked List
+- File Handling in C
+- Dynamic Memory Allocation
 - String manipulation
 - Modular programming
-- Dynamic data handling
 
 ---
 
 ## 🛠️ Technologies Used
 - Language: C
-- Compiler: GCC / Any C Compiler
+- Compiler: GCC
 
 ---
 
